@@ -1,0 +1,16 @@
+{
+    "hatslogic-mobile-media": {
+        "productDetail": {
+            "cardTitle": "Mobile media",
+            "emptyState": "No mobile media assigned yet.",
+            "addMedia": "Add mobile media",
+            "uploadLabel": "Upload mobile media",
+            "duplicateWarning": "This media is already assigned as mobile media.",
+            "coverSubline": "Cover image",
+            "cardSubtitle": "Add files to the product's mobile media gallery.",
+            "errorSavingMobileMedia": "Error saving mobile media items.",
+            "errorLoadingMobileMedia": "Failed to load mobile media items.",
+            "errorLoadingParentMobileMedia": "Failed to load parent mobile media items."
+        }
+    }
+}

@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+
+<container xmlns="http://symfony.com/schema/dic/services"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://symfony.com/schema/dic/services http://symfony.com/schema/dic/services/services-1.0.xsd">
+
+    <services>
+        <defaults autowire="true" autoconfigure="true" public="false" />
+
+        <service id="HatslogicMobileMedia\Core\Content\Product\MobileMedia\ProductMobileMediaDefinition">
+            <tag name="shopware.entity.definition" entity="product_mobile_media" />
+        </service>
+
+        <service id="HatslogicMobileMedia\Core\Content\Product\MobileMedia\ProductMobileMediaHydrator"
+            public="true">
+            <argument type="service" id="service_container" />
+            <tag name="shopware.entity.hydrator" />
+        </service>
+
+        <service id="HatslogicMobileMedia\Core\Content\Product\Extension\ProductExtension">
+            <tag name="shopware.entity.extension" />
+        </service>
+        
+        <service id="Detection\MobileDetect" class="Detection\MobileDetect">
+        </service>
+
+        <service id="HatslogicMobileMedia\Subscriber\ProductMediaSwapSubscriber">
+            <argument type="service" id="request_stack" />
+            <argument type="service" id="Detection\MobileDetect" />
+            <tag name="kernel.event_subscriber" />
+        </service>
+
+    </services>
+</container>

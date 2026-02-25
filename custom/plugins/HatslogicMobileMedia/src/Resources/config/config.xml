@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/shopware/platform/master/src/Core/System/SystemConfig/Schema/config.xsd">
+
+    <card>
+        <title>Product gallery settings</title>
+        <title lang="de-DE">Produktgalerie-Einstellungen</title>
+        <input-field type="single-select">
+            <name>MobileImageHeight</name>
+            <label>Mobile Gallery Height</label>
+            <label lang="de-DE">Mobile Galerie Höhe</label>
+            <helpText>Sets the mobile gallery height. Use vw (viewport width) to size relative to screen width (keeps image height relative to screen width), vh (viewport height) to size relative to screen height, or px for a fixed height. Choose vw for fluid, width-based layout; vh to limit by screen height; px for exact pixels.</helpText>
+            <helpText lang="de-DE">Legt die Höhe der mobilen Galerie fest. Verwenden Sie vw (Viewport-Breite) für relative Breite (volle Breite), vh (Viewport-Höhe) zur Begrenzung nach Bildschirmhöhe oder px für feste Höhe. vw = fluid, vh = nach Höhe begrenzt, px = feste Pixel.</helpText>
+            <defaultValue>100vw</defaultValue>
+            <options>
+                 <option>
+                    <id>80vw</id>
+                    <name>80vw</name>
+                    <name lang="de-DE">80vw</name>
+                </option>
+                 <option>
+                    <id>90vw</id>
+                    <name>90vw</name>
+                    <name lang="de-DE">90vw</name>
+                </option>
+                <option>
+                    <id>100vw</id>
+                    <name>100vw</name>
+                    <name lang="de-DE">100vw</name>
+                </option>
+                <option>
+                    <id>110vw</id>
+                    <name>110vw</name>
+                    <name lang="de-DE">110vw</name>
+                </option>
+                <option>
+                    <id>120vw</id>
+                    <name>120vw</name>
+                    <name lang="de-DE">120vw</name>
+                </option>
+                <option>
+                    <id>400px</id>
+                    <name>400px</name>
+                    <name lang="de-DE">400px</name>
+                </option>
+                 <option>
+                    <id>450px</id>
+                    <name>450px</name>
+                    <name lang="de-DE">450px</name>
+                </option>
+                <option>
+                    <id>500px</id>
+                    <name>500px</name>
+                    <name lang="de-DE">500px</name>
+                </option>
+                 <option>
+                    <id>550px</id>
+                    <name>550px</name>
+                    <name lang="de-DE">550px</name>
+                </option>
+                <option>
+                    <id>600px</id>
+                    <name>600px</name>
+                    <name lang="de-DE">600px</name>
+                </option>
+                <option>
+                    <id>650px</id>
+                    <name>650px</name>
+                    <name lang="de-DE">650px</name>
+                </option>
+                <option>
+                    <id>700px</id>
+                    <name>700px</name>
+                    <name lang="de-DE">700px</name>
+                </option>
+                <option>
+                    <id>750px</id>
+                    <name>750px</name>
+                    <name lang="de-DE">750px</name>
+                </option>
+                <option>
+                    <id>60vh</id>
+                    <name>60vh</name>
+                    <name lang="de-DE">60vh</name>
+                </option>
+                <option>
+                    <id>65vh</id>
+                    <name>65vh</name>
+                    <name lang="de-DE">65vh</name>
+                </option>
+                 <option>
+                    <id>70vh</id>
+                    <name>70vh</name>
+                    <name lang="de-DE">70vh</name>
+                </option>
+                <option>
+                    <id>75vh</id>
+                    <name>75vh</name>
+                    <name lang="de-DE">75vh</name>
+                </option>
+                <option>
+                    <id>80vh</id>
+                    <name>80vh</name>
+                    <name lang="de-DE">80vh</name>
+                </option>
+                
+            </options>
+        </input-field>
+    </card>
+    
+</config>

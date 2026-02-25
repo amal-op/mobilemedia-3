@@ -1,0 +1,16 @@
+{
+    "hatslogic-mobile-media": {
+        "productDetail": {
+            "cardTitle": "Mobile Medien",
+            "emptyState": "Noch keine mobilen Medien zugewiesen.",
+            "addMedia": "Mobile Medien hinzufügen",
+            "uploadLabel": "Mobile Medien hochladen",
+            "duplicateWarning": "Dieses Medium ist bereits als mobiles Medium zugewiesen.",
+            "coverSubline": "Titelbild",
+            "cardSubtitle": "Dateien zur mobilen Mediengalerie des Produkts hinzufügen.",
+            "errorSavingMobileMedia": "Fehler beim Speichern der mobilen Medien.",
+            "errorLoadingMobileMedia": "Mobile Medien konnten nicht geladen werden.",
+            "errorLoadingParentMobileMedia": "Übergeordnete mobile Medien konnten nicht geladen werden."
+        }
+    }
+}

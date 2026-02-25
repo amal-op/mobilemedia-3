@@ -1,0 +1,11 @@
+{
+  "main.js": {
+    "file": "assets/hatslogic-mobile-media-Dpw8aIrM.js",
+    "name": "hatslogic-mobile-media",
+    "src": "main.js",
+    "isEntry": true,
+    "css": [
+      "assets/hatslogic-mobile-media-C6-gxvfg.css"
+    ]
+  }
+}

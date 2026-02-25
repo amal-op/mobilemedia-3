@@ -1,0 +1,25 @@
+{
+  "base": "/bundles/hatslogicmobilemedia/administration/",
+  "entryPoints": {
+    "hatslogic-mobile-media": {
+      "css": [
+        "/bundles/hatslogicmobilemedia/administration/assets/hatslogic-mobile-media-C6-gxvfg.css"
+      ],
+      "dynamic": [],
+      "js": [
+        "/bundles/hatslogicmobilemedia/administration/assets/hatslogic-mobile-media-Dpw8aIrM.js"
+      ],
+      "legacy": false,
+      "preload": []
+    }
+  },
+  "legacy": false,
+  "metadatas": {},
+  "version": [
+    "7.1.0",
+    7,
+    1,
+    0
+  ],
+  "viteServer": null
+}

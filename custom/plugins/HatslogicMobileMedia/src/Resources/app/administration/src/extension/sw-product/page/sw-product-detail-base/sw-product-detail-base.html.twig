@@ -1,0 +1,39 @@
+{% block sw_product_detail_base_media %}
+	{% parent %}
+
+	{% block hatslogic_mobile_media_product_detail_base_mobile_media %}
+		<sw-inherit-wrapper v-show="showProductCard('media')" ref="productMobileMediaInheritance" v-model:value="product.mobileMedia" class="hatslogic-mobile-media-product-detail-base__mobile-media" :inherited-value="parentProduct.mobileMedia" :custom-restore-inheritance-function="mobileMediaRestoreInheritanceFunction" :custom-remove-inheritance-function="mobileMediaRemoveInheritanceFunction" is-association>
+			<template #content="{ isInherited, isInheritField, restoreInheritance, removeInheritance }">
+
+				{% block hatslogic_mobile_media_product_detail_base_mobile_media_card %}
+					<mt-card :subtitle="$tc('hatslogic-mobile-media.productDetail.cardSubtitle')" :is-loading="loading.product || loading.mobileMedia" :class="{ 'sw-card__inherited': isInherited }" position-identifier="sw-product-detail-base-mobile-media">
+
+						<template #title>
+							{% block hatslogic_mobile_media_product_detail_base_mobile_media_card_title %}
+								<div class="sw-card__title" :class="{ 'sw-card__title__inherited': isInherited }">
+									<sw-inheritance-switch v-if="isInheritField" class="sw-inherit-wrapper__inheritance-icon" :is-inherited="isInherited" @inheritance-restore="restoreInheritance" @inheritance-remove="removeInheritance"/>
+									{{ $tc('hatslogic-mobile-media.productDetail.cardTitle') }}
+								</div>
+							{% endblock %}
+						</template>
+
+						{% block hatslogic_mobile_media_product_detail_base_mobile_media_card_form %}
+							<hatslogic-product-mobile-media-form v-if="mobileMediaFormVisible" :key="'mobile-' + isInherited" :is-inherited="isInherited" :disabled="isInherited || !acl.can('product.editor')" @media-open="onOpenMobileMediaModal"/>
+						{% endblock %}
+
+					</mt-card>
+				{% endblock %}
+
+			</template>
+		</sw-inherit-wrapper>
+	{% endblock %}
+{% endblock %}
+
+{% block sw_product_detail_base_media_modal %}
+	{% parent %}
+
+	{% block hatslogic_mobile_media_product_detail_base_mobile_media_modal %}
+		<sw-media-modal-v2 v-if="showMobileMediaModal" :initial-folder-id="mediaDefaultFolderId" :entity-context="product.getEntityName()" @media-modal-selection-change="onAddMobileMedia" @modal-close="onCloseMobileMediaModal"/>
+	{% endblock %}
+	
+{% endblock %}

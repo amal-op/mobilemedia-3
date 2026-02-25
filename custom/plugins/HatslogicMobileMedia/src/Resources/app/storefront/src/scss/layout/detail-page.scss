@@ -1,0 +1,13 @@
+body {
+  &.is-ctl-product {
+    .gallery-slider-item.is-cover,
+    .gallery-slider-item.is-contain,
+    .gallery-slider-single-image.is-cover,
+    .gallery-slider-single-image.is-contain {
+      @media (max-width: 767px) {
+        min-height: var(--hatslogic-mobile-image-height) !important;
+        height: var(--hatslogic-mobile-image-height) !important;
+      }
+    }
+  }
+}

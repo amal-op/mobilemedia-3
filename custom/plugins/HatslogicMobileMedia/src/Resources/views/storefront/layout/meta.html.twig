@@ -1,0 +1,10 @@
+ {% sw_extends '@Storefront/storefront/layout/meta.html.twig' %}
+ 
+ {% block layout_head_stylesheet %}
+     {{ parent() }}
+    <style>
+        :root {
+            --hatslogic-mobile-image-height: {{ config('HatslogicMobileMedia.config.MobileImageHeight')|default('100vw')|e('css') }};
+        }
+    </style>
+{% endblock %}
